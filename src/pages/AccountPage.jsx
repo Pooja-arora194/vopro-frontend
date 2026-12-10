@@ -56,7 +56,15 @@ const AccountPage = ({ companyIdOverride = null }) => {
       const res = await api.get(`/companies/${companyId}`);
       if (res.data.success) {
         setCompany(res.data.company);
-        setContacts(res.data.contacts || []);
+        const allContacts = res.data.contacts || [];
+        const currentUserId = user?._id || user?.id;
+        const currentUserEmail = user?.email?.toLowerCase();
+        const loggedInContact = allContacts.filter(
+          (c) =>
+            (currentUserId && String(c._id) === String(currentUserId)) ||
+            (currentUserEmail && c.email?.toLowerCase() === currentUserEmail)
+        );
+        setContacts(loggedInContact);
       }
     } catch (err) {
       console.error('Company fetch error:', err);

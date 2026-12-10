@@ -31,7 +31,20 @@ const ContactsPage = ({ companyIdOverride = null }) => {
       setLoading(true);
       const res = await api.get(`/companies/${companyId}`);
       if (res.data.success) {
-        setContacts(res.data.contacts || []);
+        const allContacts = res.data.contacts || [];
+        if (!isAdmin && !companyIdOverride) {
+          const currentUserId = user?._id || user?.id;
+          const currentUserEmail = user?.email?.toLowerCase();
+          setContacts(
+            allContacts.filter(
+              (c) =>
+                (currentUserId && String(c._id) === String(currentUserId)) ||
+                (currentUserEmail && c.email?.toLowerCase() === currentUserEmail)
+            )
+          );
+        } else {
+          setContacts(allContacts);
+        }
       }
     } catch (err) {
       console.error('Failed to fetch contacts:', err);
