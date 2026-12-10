@@ -1,0 +1,174 @@
+/* ==========================================================================
+   VoPro Solutions - Customer InvoicesPage Styles
+   Obsidian Dark, Electric Purple & Vibrant Orange
+   ========================================================================== */
+
+.invoice-summary-banner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.invoice-stat-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(109, 44, 249, 0.16);
+  border-radius: 12px;
+  padding: 10px 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06), 0 0 8px rgba(109, 44, 249, 0.04);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.2s ease;
+}
+
+.invoice-stat-card:hover {
+  border-color: #6D2CF9;
+  transform: translateY(-1px);
+}
+
+.invoice-stat-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.invoice-stat-icon-purple {
+  background: rgba(109, 44, 249, 0.1);
+  color: #6D2CF9;
+}
+
+.invoice-stat-icon-green {
+  background: rgba(16, 185, 129, 0.12);
+  color: #10B981;
+}
+
+.invoice-stat-icon-amber {
+  background: rgba(245, 158, 11, 0.12);
+  color: #D97706;
+}
+
+.invoice-stat-icon-red {
+  background: rgba(239, 68, 68, 0.12);
+  color: #EF4444;
+}
+
+.invoice-stat-amount {
+  font-size: 1rem;
+  font-weight: 800;
+  font-family: var(--font-heading);
+  color: var(--text-main);
+  line-height: 1.15;
+}
+
+.invoice-stat-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+
+.invoice-number-cell {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.72rem;
+  color: var(--vopro-purple);
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.invoice-number-cell:hover {
+  color: var(--text-main);
+  text-decoration: underline;
+}
+
+.invoice-amount-cell {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: var(--text-main);
+}
+
+/* Compact filter bar, table & buttons on Invoices page */
+.invoices-page .filters-bar {
+  margin-bottom: 10px;
+  gap: 8px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.invoices-page .search-input-box {
+  max-width: 240px;
+}
+
+.invoices-page .search-input-box .form-input {
+  height: 34px;
+  box-sizing: border-box;
+  padding: 0 10px 0 32px;
+  font-size: 0.75rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+}
+
+.invoices-page .filter-select {
+  height: 34px;
+  box-sizing: border-box;
+  padding: 0 28px 0 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-main);
+  background: #FFFFFF;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+  min-width: 130px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.invoices-page .filter-select:focus {
+  border-color: #6D2CF9;
+  box-shadow: 0 0 0 3px rgba(109, 44, 249, 0.12);
+}
+
+.invoices-page .vopro-card {
+  padding: 10px 12px;
+}
+
+.invoices-page .vopro-table th {
+  font-size: 0.625rem;
+  padding: 7px 10px;
+}
+
+.invoices-page .vopro-table td {
+  font-size: 0.72rem;
+  padding: 7px 10px;
+}
+
+.invoices-page .btn-sm {
+  padding: 3px 8px;
+  font-size: 0.6875rem;
+}
+
+@media (max-width: 1000px) {
+  .invoice-summary-banner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .invoice-summary-banner {
+    grid-template-columns: 1fr;
+  }
+  .invoices-page .search-input-box,
+  .invoices-page .filter-select {
+    max-width: 100%;
+    width: 100%;
+  }
+}

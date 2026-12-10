@@ -1,0 +1,295 @@
+/* ==========================================================================
+   VoPro Solutions - Customer Modals & Dialogs Styles
+   Obsidian Dark (#07000D), Deep Cards (#0F071D), Electric Purple (#6D2CF9)
+   ========================================================================== */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 20px;
+}
+
+.modal-content {
+  background: #FFFFFF;
+  border: 1px solid rgba(109, 44, 249, 0.35);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8), 0 0 24px rgba(109, 44, 249, 0.2);
+  width: 100%;
+  max-width: 520px;
+  overflow: hidden;
+  animation: modalEnter 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modal-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(109, 44, 249, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #F8F9FD;
+}
+
+.modal-header h3 {
+  font-family: var(--font-heading);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.modal-close-btn, .btn-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.modal-close-btn:hover, .btn-close:hover {
+  background: rgba(109, 44, 249, 0.15);
+  color: var(--text-main);
+}
+
+.modal-body {
+  padding: 20px;
+  color: var(--text-main);
+}
+
+.modal-footer {
+  padding: 14px 20px;
+  border-top: 1px solid rgba(109, 44, 249, 0.2);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  background: #F8F9FD;
+}
+
+.modal-header-icon-box {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.modal-header-icon-primary {
+  background: rgba(109, 44, 249, 0.18);
+  color: var(--vopro-purple);
+  border: 1px solid rgba(109, 44, 249, 0.35);
+}
+
+.modal-header-icon-warning {
+  background: rgba(255, 102, 51, 0.15);
+  color: #FF6633;
+  border: 1px solid rgba(255, 102, 51, 0.3);
+}
+
+.modal-header-icon-success {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10B981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.modal-grid-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.modal-grid-3col {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+}
+
+.modal-highlight-box {
+  background: #F8F9FD;
+  border: 1px solid rgba(109, 44, 249, 0.25);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+}
+
+.modal-drag-drop-zone {
+  border: 2px dashed rgba(109, 44, 249, 0.4);
+  border-radius: 14px;
+  padding: 30px 20px;
+  text-align: center;
+  background: #F8F9FD;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.modal-drag-drop-zone:hover {
+  border-color: #6D2CF9;
+  background: #F3F0FF;
+}
+
+.drag-icon-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(109, 44, 249, 0.2);
+  color: var(--vopro-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+
+.scan-progress-banner {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8125rem;
+}
+
+.scan-progress-scanning {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #FBBF24;
+}
+
+.scan-progress-clean {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #34D399;
+}
+
+.checkbox-label-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.custom-checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: #6D2CF9;
+  cursor: pointer;
+}
+
+/* Printable Invoice Specifics */
+.invoice-brand-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid rgba(109, 44, 249, 0.25);
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.invoice-totals-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.invoice-totals-box {
+  width: 185px;
+}
+
+.invoice-total-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.invoice-grand-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0 2px;
+  border-top: 1px solid rgba(109, 44, 249, 0.3);
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.bank-details-box {
+  background: #F8F9FD;
+  border: 1px solid rgba(109, 44, 249, 0.25);
+  border-radius: 10px;
+  padding: 16px;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+/* Print Stylesheet for Invoices */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-invoice, #printable-invoice * {
+    visibility: visible;
+  }
+  #printable-invoice {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 0;
+  }
+  .modal-overlay {
+    position: static;
+    background: none;
+  }
+  .modal-content {
+    box-shadow: none;
+    border: none;
+    max-width: 100%;
+  }
+  .modal-header, .modal-footer {
+    display: none !important;
+  }
+}
+
+/* Responsive Modal Rules */
+@media (max-width: 650px) {
+  .modal-grid-2col, .modal-grid-3col {
+    grid-template-columns: 1fr;
+  }
+  .modal-content {
+    padding: 0;
+  }
+  .modal-body {
+    padding: 16px;
+  }
+  .modal-header, .modal-footer {
+    padding: 14px 16px;
+  }
+}

@@ -1,0 +1,93 @@
+/* ==========================================================================
+   VoPro Solutions - Customer FilesPage Styles
+   Obsidian Dark, Electric Purple & Vibrant Orange
+   ========================================================================== */
+
+.security-assurance-banner {
+  background: linear-gradient(135deg, rgba(109, 44, 249, 0.25) 0%, rgba(15, 7, 29, 0.95) 100%);
+  border: 1px solid rgba(109, 44, 249, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  color: #FFFFFF;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.assurance-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.assurance-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(109, 44, 249, 0.2);
+  border: 1px solid rgba(109, 44, 249, 0.4);
+  color: #C4B5FD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.assurance-title {
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.assurance-desc {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.file-row-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-row-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: rgba(109, 44, 249, 0.15);
+  border: 1px solid rgba(109, 44, 249, 0.3);
+  color: #C4B5FD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.file-name-text {
+  font-weight: 700;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+}
+
+.file-meta-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.download-locked-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  color: #FBBF24;
+  background: rgba(245, 158, 11, 0.15);
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
