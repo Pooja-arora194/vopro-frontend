@@ -470,3 +470,22 @@ h1, h2, h3, h4, h5, h6 {
     transform: rotate(360deg);
   }
 }
+
+/* Phone Input with Country Dial Code */
+.cust-phone-group {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.form-select.cust-phone-code-select {
+  width: 96px;
+  flex-shrink: 0;
+  padding: 6px 20px 6px 8px;
+  font-size: 0.75rem;
+}
+
+.form-input.cust-phone-num-input {
+  flex: 1;
+  min-width: 0;
+}

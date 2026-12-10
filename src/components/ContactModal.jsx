@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { X, UserPlus, Save, AlertCircle, Loader2 } from 'lucide-react';
 import api from '../services/api';
+import PhoneInputWithCode from './PhoneInputWithCode';
 import '../styles/Modals.css';
 
 const ContactModal = ({ companyId, contact = null, onClose, onSuccess }) => {
@@ -140,23 +141,19 @@ const ContactModal = ({ companyId, contact = null, onClose, onSuccess }) => {
             <div className="modal-grid-3col">
               <div className="form-group">
                 <label className="form-label">Telephone</label>
-                <input
-                  type="text"
-                  className="form-input"
-                  placeholder="+44 (0) 20 7946 0000"
+                <PhoneInputWithCode
                   value={phone}
-                  onChange={(e) => setPhone(e.target.value)}
+                  onChange={setPhone}
+                  placeholder="20 7946 0000"
                 />
               </div>
 
               <div className="form-group">
                 <label className="form-label">Mobile</label>
-                <input
-                  type="text"
-                  className="form-input"
-                  placeholder="+44 7700 900077"
+                <PhoneInputWithCode
                   value={mobile}
-                  onChange={(e) => setMobile(e.target.value)}
+                  onChange={setMobile}
+                  placeholder="7700 900077"
                 />
               </div>
 
