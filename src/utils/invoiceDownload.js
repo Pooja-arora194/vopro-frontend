@@ -47,8 +47,8 @@ export const downloadInvoiceFile = (invoice) => {
         <tr>
           <td>${item.description}</td>
           <td style="text-align:center;">${item.quantity}</td>
-          <td style="text-align:right;">£${item.unitPrice.toFixed(2)}</td>
-          <td style="text-align:right;">£${item.total.toFixed(2)}</td>
+          <td style="text-align:right;">₹${item.unitPrice.toFixed(2)}</td>
+          <td style="text-align:right;">₹${item.total.toFixed(2)}</td>
         </tr>`
     )
     .join('');
@@ -99,7 +99,7 @@ export const downloadInvoiceFile = (invoice) => {
     </thead>
     <tbody>${itemsRows}</tbody>
   </table>
-  <div class="total">Total Amount: £${Number(invoice.amount || 0).toFixed(2)}</div>
+  <div class="total">Total Amount: ₹${Number(invoice.amount || 0).toFixed(2)}</div>
 </body>
 </html>`;
 

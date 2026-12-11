@@ -151,7 +151,7 @@ const CustomerDashboard = () => {
             </div>
           </div>
           <div className="stat-value">
-            £{Number(invoiceSummary.totalDue || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+            ₹{Number(invoiceSummary.totalDue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
           </div>
           <div className="stat-desc">
             {invoiceSummary.countOverdue > 0
@@ -215,7 +215,7 @@ const CustomerDashboard = () => {
                       <td>{new Date(inv.dueDate).toLocaleDateString()}</td>
                       <td>
                         <strong style={{ color: 'var(--text-main)' }}>
-                          £{Number(inv.amount || 0).toFixed(2)}
+                          ₹{Number(inv.amount || 0).toFixed(2)}
                         </strong>
                       </td>
                       <td>

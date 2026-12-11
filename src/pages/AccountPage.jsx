@@ -199,7 +199,7 @@ const AccountPage = ({ companyIdOverride = null }) => {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '10px' }}>
                 <div>
                   <div className="account-field-label">Billing / Month</div>
-                  <div className="account-field-value">£{Number(company?.billingSummary?.monthlyAmount || 0).toFixed(2)}</div>
+                  <div className="account-field-value">₹{Number(company?.billingSummary?.monthlyAmount || 0).toFixed(2)}</div>
                 </div>
                 <div>
                   <div className="account-field-label">Credit Period</div>

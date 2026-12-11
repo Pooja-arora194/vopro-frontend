@@ -138,6 +138,18 @@
   font-size: 0.6875rem;
 }
 
+.agreements-page .filter-reset-btn {
+  height: 34px;
+  padding: 0 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
 @media (max-width: 768px) {
   .search-input-box {
     max-width: 100%;

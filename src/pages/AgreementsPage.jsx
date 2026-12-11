@@ -117,6 +117,19 @@ const AgreementsPage = ({ companyIdOverride = null }) => {
             </option>
           ))}
         </select>
+
+        {(selectedCategory !== 'All' || searchTerm) && (
+          <button
+            type="button"
+            className="btn btn-secondary filter-reset-btn"
+            onClick={() => {
+              setSelectedCategory('All');
+              setSearchTerm('');
+            }}
+          >
+            Reset
+          </button>
+        )}
       </div>
 
       {/* Documents Table */}

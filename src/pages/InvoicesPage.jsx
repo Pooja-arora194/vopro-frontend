@@ -87,7 +87,7 @@ const InvoicesPage = ({ companyIdOverride = null }) => {
           </div>
           <div>
             <div className="invoice-stat-amount">
-              £{Number(summary.totalInvoiced || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              ₹{Number(summary.totalInvoiced || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </div>
             <div className="invoice-stat-label">Total Billed</div>
           </div>
@@ -99,7 +99,7 @@ const InvoicesPage = ({ companyIdOverride = null }) => {
           </div>
           <div>
             <div className="invoice-stat-amount" style={{ color: 'var(--success)' }}>
-              £{Number(summary.totalPaid || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              ₹{Number(summary.totalPaid || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </div>
             <div className="invoice-stat-label">Total Paid</div>
           </div>
@@ -111,7 +111,7 @@ const InvoicesPage = ({ companyIdOverride = null }) => {
           </div>
           <div>
             <div className="invoice-stat-amount" style={{ color: 'var(--primary)' }}>
-              £{Number(summary.totalDue || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              ₹{Number(summary.totalDue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </div>
             <div className="invoice-stat-label">Outstanding Due</div>
           </div>
@@ -123,7 +123,7 @@ const InvoicesPage = ({ companyIdOverride = null }) => {
           </div>
           <div>
             <div className="invoice-stat-amount" style={{ color: summary.countOverdue > 0 ? 'var(--danger)' : 'var(--text-muted)' }}>
-              £{Number(summary.totalOverdue || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              ₹{Number(summary.totalOverdue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </div>
             <div className="invoice-stat-label">Overdue</div>
           </div>
@@ -155,6 +155,19 @@ const InvoicesPage = ({ companyIdOverride = null }) => {
             </option>
           ))}
         </select>
+
+        {(selectedStatus !== 'All' || searchTerm) && (
+          <button
+            type="button"
+            className="btn btn-secondary filter-reset-btn"
+            onClick={() => {
+              setSelectedStatus('All');
+              setSearchTerm('');
+            }}
+          >
+            Reset
+          </button>
+        )}
       </div>
 
       {/* Invoices Data Table */}
@@ -167,7 +180,7 @@ const InvoicesPage = ({ companyIdOverride = null }) => {
                 {isAdmin && <th>Customer Account</th>}
                 <th>Invoice Date</th>
                 <th>Due Date</th>
-                <th>Amount (GBP)</th>
+                <th>Amount (INR)</th>
                 <th>Status</th>
                 <th style={{ textAlign: 'right' }}>Actions</th>
               </tr>
@@ -215,7 +228,7 @@ const InvoicesPage = ({ companyIdOverride = null }) => {
                     </td>
 
                     <td className="invoice-amount-cell">
-                      £{Number(inv.amount).toFixed(2)}
+                      ₹{Number(inv.amount).toFixed(2)}
                     </td>
 
                     <td>

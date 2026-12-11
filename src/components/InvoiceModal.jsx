@@ -93,10 +93,10 @@ const InvoiceModal = ({ invoice, onClose }) => {
                     {item.quantity}
                   </td>
                   <td style={{ textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>
-                    £{item.unitPrice.toFixed(2)}
+                    ₹{item.unitPrice.toFixed(2)}
                   </td>
                   <td style={{ textAlign: 'right', fontWeight: '700', fontVariantNumeric: 'tabular-nums' }}>
-                    £{item.total.toFixed(2)}
+                    ₹{item.total.toFixed(2)}
                   </td>
                 </tr>
               ))}
@@ -109,13 +109,13 @@ const InvoiceModal = ({ invoice, onClose }) => {
               <div className="invoice-total-line">
                 <span>Subtotal:</span>
                 <span style={{ fontVariantNumeric: 'tabular-nums' }}>
-                  £{Number(invoice.amount || 0).toFixed(2)}
+                  ₹{Number(invoice.amount || 0).toFixed(2)}
                 </span>
               </div>
               <div className="invoice-grand-total">
                 <span>Total Amount:</span>
                 <span style={{ color: 'var(--primary)', fontVariantNumeric: 'tabular-nums' }}>
-                  £{Number(invoice.amount || 0).toFixed(2)}
+                  ₹{Number(invoice.amount || 0).toFixed(2)}
                 </span>
               </div>
             </div>
