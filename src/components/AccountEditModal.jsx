@@ -21,7 +21,7 @@ const AccountEditModal = ({ company, onClose, onSuccess }) => {
 
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
-
+  console.log(' ')
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
