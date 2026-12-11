@@ -26,6 +26,6 @@ jobs:
         run: npm run build
 
       - name: Deploy to Nginx
-        run: |
+        run: |  
           sudo rsync -av --delete dist/ /var/www/html/
           sudo systemctl reload nginx
