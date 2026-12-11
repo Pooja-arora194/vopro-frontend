@@ -113,7 +113,7 @@ const CustomerLoginPage = () => {
                   type="email"
                   className="form-input login-input-padded"
                   required
-                  placeholder="john.davis@apexlogistics.co.uk"
+                  placeholder="example@gmail.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                 />
